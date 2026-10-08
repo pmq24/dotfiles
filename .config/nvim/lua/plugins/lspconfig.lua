@@ -1,6 +1,7 @@
 -- SUPPORTED LANGUAGES: https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md
 
 local LANGUAGE_SERVERS = {
+	"cssls",
 	"dockerls",
 	"gopls",
 	"html",

@@ -1,9 +1,10 @@
 local M = {
 	"nvim-focus/focus.nvim",
+	enabled = false,
 	event = "VeryLazy",
 	opts = {
 		autoresize = {
-			minwidth = 10
+			minwidth = 20
 		}
 
 	}

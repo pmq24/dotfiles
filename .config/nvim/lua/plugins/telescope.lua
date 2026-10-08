@@ -41,7 +41,13 @@ local M = {
 			},
 			pickers = {
 				find_files = {
-					hidden = true,
+					-- List hidden files as usual, plus .env files even when they're gitignored
+					find_command = {
+						"sh",
+						"-c",
+						"rg --files --hidden -g '!.git/' -g '!.env*';"
+							.. "rg --files --hidden --no-ignore -g '.env*' -g '!.git/' -g '!node_modules/'",
+					},
 				},
 			},
 		}
@@ -51,6 +57,7 @@ local M = {
 function M.config(spec, opts)
 	local telescope = require(spec.main)
 	local telescope_builtin = require('telescope.builtin')
+	local telescope_actions = require('telescope.actions')
 
 	telescope.setup(opts)
 	telescope.load_extension("fzf")

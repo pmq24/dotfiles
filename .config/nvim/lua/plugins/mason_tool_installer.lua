@@ -8,6 +8,7 @@ local M = {
 	lazy = false,
 	opts = {
 		ensure_installed = {
+			"css-lsp",
 			"eslint-lsp",
 			"gopls",
 			"html-lsp",

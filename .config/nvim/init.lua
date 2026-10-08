@@ -34,12 +34,9 @@ require("lazy").setup("plugins", {
 })
 
 vim.cmd.colorscheme("everforest")
+-- vim.cmd.colorscheme("poimandres")
 
 -- Keymaps
-vim.keymap.set("n", "qqq", function()
-	vim.cmd("wqa!")
-end, { desc = "Save all files and quit Neovim" })
-
 vim.keymap.set("n", "<C-s>", function()
 	vim.cmd("w!")
 end, { desc = "Save" })
@@ -63,3 +60,9 @@ vim.keymap.set("n", "q", function()
 end, { desc = "󰅖 Quit the current buffer" })
 
 vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
+vim.keymap.set("n", "<leader>z", "<cmd>tabnew %<CR>", { desc = "Focus on pane" })
+vim.keymap.set("n", "<leader>x", "<cmd>tabclose<CR>", { desc = "Close Tab" })
+vim.keymap.set("n", "<leader>l", function()
+	vim.wo.winfixbuf = not vim.wo.winfixbuf
+end, { desc = "Toggle lock buffer" })
+
