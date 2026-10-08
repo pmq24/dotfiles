@@ -13,8 +13,6 @@ plugins=(
   zsh-autosuggestions
   zsh-syntax-highlighting
 )
-
-
 fpath+=${ZSH_CUSTOM:-${ZSH:-~/.oh-my-zsh}/custom}/plugins/zsh-completions/src
 fpath+=${ASDF_DATA_DIR:-$HOME/.asdf}/completions
 autoload -U compinit && compinit
@@ -38,8 +36,19 @@ autoload -Uz edit-commamnd-line
 zle -N edit-command-line
 bindkey '^X^e' edit-command-line
 
+# Tab to autocomplete
+bindkey '^I' autosuggest-accept
+
 # Keybinds
 
 alias lg=lazygit
 alias nv=nvim
 alias q=exit
+
+# https://github.com/asdf-community/asdf-golang?tab=readme-ov-file#use
+. ${ASDF_DATA_DIR:-$HOME/.asdf}/plugins/golang/set-env.zsh
+
+# Alias AWS Login follow project
+ alias mtmlprod="aws sso login --profile mtmlproduction"
+ alias mtmlstg="aws sso login --profile mtmlstaging"
+
