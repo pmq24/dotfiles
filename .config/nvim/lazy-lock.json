@@ -2,6 +2,7 @@
   "Poimandres colorscheme for Neovim written in Lua": { "branch": "main", "commit": "a488957d803943a4201ac3b774913fcafa9e6b3a" },
   "actions-preview.nvim": { "branch": "master", "commit": "cb938c25edaac38d362555f19244a9cb85d561e8" },
   "copilot.vim": { "branch": "release", "commit": "206011a8bc5078a02560d5c44177e9849e8f8d6c" },
+  "diffview.nvim": { "branch": "main", "commit": "4516612fe98ff56ae0415a259ff6361a89419b0a" },
   "everforest: 🌲 Comfortable & Pleasant Color Scheme for Vim": { "branch": "main", "commit": "557bce922401e247a596583679bc181d4d688554" },
   "focus.nvim": { "branch": "master", "commit": "26a755c363284547196ceb258a83f92608d7979b" },
   "indent-blankline.nvim": { "branch": "master", "commit": "005b56001b2cb30bfa61b7986bc50657816ba4ba" },
