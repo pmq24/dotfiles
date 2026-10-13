@@ -119,7 +119,7 @@ function M.open()
 
 	local win = target_win()
 	if not win then
-		vim.notify("Pinned pane: no target, pin one with <leader>P", vim.log.levels.WARN)
+		vim.notify("Pinned pane: no target, pin one with <leader>pp", vim.log.levels.WARN)
 		return
 	end
 	if vim.wo[win].winfixbuf then
