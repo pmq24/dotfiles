@@ -66,3 +66,9 @@ vim.keymap.set("n", "<leader>l", function()
 	vim.wo.winfixbuf = not vim.wo.winfixbuf
 end, { desc = "Toggle lock buffer" })
 
+vim.keymap.set("n", "<leader>P", function()
+	require("pinned_pane").pin()
+end, { desc = "Pin/unpin pane as target for gF" })
+vim.keymap.set({ "n", "x" }, "gF", function()
+	require("pinned_pane").open()
+end, { desc = "Open selection (or WORD under cursor) in pinned pane" })
