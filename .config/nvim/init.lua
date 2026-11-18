@@ -60,9 +60,9 @@ vim.keymap.set("n", "q", function()
 end, { desc = "󰅖 Quit the current buffer" })
 
 vim.keymap.set("t", "<D-Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
+vim.keymap.set({ "n", "i", "v", "t", "c" }, "<C-S-D-q>", "<cmd>qa<CR>", { desc = "Quit everything" })
 vim.keymap.set("n", "<leader>z", "<cmd>tabnew %<CR>", { desc = "Focus on pane" })
 vim.keymap.set("n", "<leader>x", "<cmd>tabclose<CR>", { desc = "Close Tab" })
 vim.keymap.set("n", "<leader>l", function()
 	vim.wo.winfixbuf = not vim.wo.winfixbuf
 end, { desc = "Toggle lock buffer" })
-
