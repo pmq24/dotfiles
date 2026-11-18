@@ -49,6 +49,4 @@ alias q=exit
 . ${ASDF_DATA_DIR:-$HOME/.asdf}/plugins/golang/set-env.zsh
 
 # Alias AWS Login follow project
- alias mtmlprod="aws sso login --profile mtmlproduction"
- alias mtmlstg="aws sso login --profile mtmlstaging"
 
