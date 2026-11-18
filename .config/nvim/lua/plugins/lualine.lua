@@ -40,21 +40,13 @@ local M = {
 			lualine_y = {},
 			lualine_z = {
 				function()
-					return require("pinned_pane").is_pinned() and "󰐃" or ""
-				end,
-				function()
 					return vim.wo.winfixbuf and '' or ''
 				end,
 			},
 		},
 		inactive_sections = {
 			lualine_c = { "filename" },
-			lualine_x = {
-				function()
-					return require("pinned_pane").is_pinned() and "󰐃" or ""
-				end,
-				"location",
-			},
+			lualine_x = { "location" },
 		},
 	},
 }
