@@ -4,7 +4,7 @@ local M = {
 	main = "nvim-tree",
 	opts = {
 		filters = {
-			custom = { "^\\.git", "^node_modules" },
+			custom = { "^\\.git$","^node_modules" },
 			git_ignored = false,
 		},
 		git = {
