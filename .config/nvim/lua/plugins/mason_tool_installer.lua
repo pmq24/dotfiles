@@ -15,6 +15,8 @@ local M = {
 			"json-lsp",
 			"lua-language-server",
 			"prettier",
+			"pyright",
+			"ruff",
 			"ruby-lsp",
 			"stylua",
 			"tailwindcss-language-server",

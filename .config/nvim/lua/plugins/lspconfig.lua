@@ -7,6 +7,8 @@ local LANGUAGE_SERVERS = {
 	"html",
 	"jsonls",
 	"lua_ls",
+	"pyright",
+	"ruff",
 	"rubocop",
 	"ruby_lsp",
 	"tailwindcss",
@@ -43,6 +45,19 @@ function M.config()
 					completion = {
 						callSnippet = "Replace",
 					},
+				},
+			},
+		}
+	)
+
+	vim.lsp.config(
+		"pyright",
+		{
+			capabilities = capabilities,
+			settings = {
+				pyright = {
+					-- Ruff sorts imports
+					disableOrganizeImports = true,
 				},
 			},
 		}
