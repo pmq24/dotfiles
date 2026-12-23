@@ -6,9 +6,11 @@ local LANGUAGE_SERVERS = {
 	"gopls",
 	"html",
 	"jsonls",
+	"lua_ls",
 	"rubocop",
 	"ruby_lsp",
 	"tailwindcss",
+	"ts_ls",
 	"vue_ls",
 	"yamlls",
 }
@@ -68,6 +70,7 @@ function M.config()
 		}
 	)
 
+	vim.lsp.enable(LANGUAGE_SERVERS)
 
 	vim.keymap.set(
 		"n",
