@@ -16,6 +16,33 @@ return {
     },
     {
       "<c-.>",
+      function()
+        local cli = require("sidekick.cli")
+        local terminal
+        for _, state in ipairs(require("sidekick.cli.state").get({ name = "claude", attached = true })) do
+          if state.terminal and state.terminal:is_open() then
+            terminal = state.terminal
+          end
+        end
+        if terminal then
+          if not terminal:is_focused() then
+            terminal:focus()
+          end
+        else
+          cli.toggle({ name = "claude", focus = true })
+        end
+      end,
+      desc = "Sidekick Focus",
+      mode = { "n", "t", "i", "x" },
+    },
+    {
+      "<c-s-.>",
+      function() require("sidekick.cli").toggle({ name = "claude", focus = true }) end,
+      desc = "Sidekick Toggle",
+      mode = { "n", "t", "i", "x" },
+    },
+    {
+      "<c->>",
       function() require("sidekick.cli").toggle({ name = "claude", focus = true }) end,
       desc = "Sidekick Toggle",
       mode = { "n", "t", "i", "x" },
