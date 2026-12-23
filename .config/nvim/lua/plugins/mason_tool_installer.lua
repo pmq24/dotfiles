@@ -9,6 +9,7 @@ local M = {
 	opts = {
 		ensure_installed = {
 			"css-lsp",
+			"dockerfile-language-server",
 			"eslint-lsp",
 			"gopls",
 			"html-lsp",
