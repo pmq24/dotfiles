@@ -38,6 +38,20 @@ function M.config()
 	end
 
 	vim.lsp.config(
+		"cssls",
+		{
+			settings = {
+				css = {
+					lint = {
+						-- Tailwind adds at-rules such as @theme and @plugin
+						unknownAtRules = "ignore",
+					},
+				},
+			},
+		}
+	)
+
+	vim.lsp.config(
 		"lua_ls",
 		{
 			settings = {
